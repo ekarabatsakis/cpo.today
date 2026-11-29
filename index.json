@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T01:39:31Z",
+ "generated": "2026-11-29T09:28:17Z",
  "countries": [
   {
    "code": "BE",
@@ -10,8 +10,8 @@
    "source_url": "https://transportdata.be/dataset/road-public-charging-network",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-11-29T01:39:08Z",
-   "dynamic_ts": "2026-11-29T01:39:08Z",
+   "static_ts": "2026-11-29T09:28:05Z",
+   "dynamic_ts": "2026-11-29T09:28:05Z",
    "locations": 3663,
    "evses": 10973
   },
@@ -52,10 +52,10 @@
    "source_url": "https://electrokinisi.yme.gov.gr/public/HelpMyfah/PublicData/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-11-28T02:38:15Z",
-   "dynamic_ts": "2026-11-29T01:36:46Z",
-   "locations": 4365,
-   "evses": 10224
+   "static_ts": "2026-11-29T02:38:24Z",
+   "dynamic_ts": "2026-11-29T09:26:46Z",
+   "locations": 4366,
+   "evses": 10226
   },
   {
    "code": "LT",
@@ -66,8 +66,8 @@
    "source_url": "https://ev.vialietuva.lt/en/data-provision",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-11-29T01:38:40Z",
-   "dynamic_ts": "2026-11-29T01:38:40Z",
+   "static_ts": "2026-11-29T09:27:00Z",
+   "dynamic_ts": "2026-11-29T09:27:00Z",
    "locations": 1983,
    "evses": 5779
   },
@@ -80,8 +80,8 @@
    "source_url": "https://data.public.lu/en/pages/topics/transport-charging-points-points-de-charge/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-11-29T01:39:13Z",
-   "dynamic_ts": "2026-11-29T01:39:13Z",
+   "static_ts": "2026-11-29T09:28:12Z",
+   "dynamic_ts": "2026-11-29T09:28:12Z",
    "locations": 743,
    "evses": 3065
   },
@@ -94,10 +94,10 @@
    "source_url": "https://docs.ndw.nu/en/data-uitwisseling/interface-beschrijvingen/dafne-api/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-11-29T01:38:00Z",
-   "dynamic_ts": "2026-11-29T01:38:00Z",
-   "locations": 73461,
-   "evses": 187802
+   "static_ts": "2026-11-29T09:27:00Z",
+   "dynamic_ts": "2026-11-29T09:27:00Z",
+   "locations": 73477,
+   "evses": 187825
   }
  ]
 }
