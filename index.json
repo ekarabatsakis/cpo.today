@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T18:08:32Z",
+ "generated": "2026-11-30T00:05:51Z",
  "countries": [
   {
    "code": "BE",
@@ -10,8 +10,8 @@
    "source_url": "https://transportdata.be/dataset/road-public-charging-network",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-11-29T18:08:21Z",
-   "dynamic_ts": "2026-11-29T18:08:21Z",
+   "static_ts": "2026-11-30T00:05:42Z",
+   "dynamic_ts": "2026-11-30T00:05:42Z",
    "locations": 3664,
    "evses": 10974
   },
@@ -53,7 +53,7 @@
    "refresh_minutes": 10,
    "live": true,
    "static_ts": "2026-11-29T02:38:24Z",
-   "dynamic_ts": "2026-11-29T17:56:47Z",
+   "dynamic_ts": "2026-11-29T23:56:46Z",
    "locations": 4366,
    "evses": 10226
   },
@@ -66,10 +66,10 @@
    "source_url": "https://ev.vialietuva.lt/en/data-provision",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-11-29T09:27:00Z",
-   "dynamic_ts": "2026-11-29T09:27:00Z",
+   "static_ts": "2026-11-30T00:04:28Z",
+   "dynamic_ts": "2026-11-30T00:04:28Z",
    "locations": 1983,
-   "evses": 5779
+   "evses": 5787
   },
   {
    "code": "LU",
@@ -80,8 +80,8 @@
    "source_url": "https://data.public.lu/en/pages/topics/transport-charging-points-points-de-charge/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-11-29T18:08:27Z",
-   "dynamic_ts": "2026-11-29T18:08:27Z",
+   "static_ts": "2026-11-30T00:05:48Z",
+   "dynamic_ts": "2026-11-30T00:05:48Z",
    "locations": 743,
    "evses": 3065
   },
@@ -94,10 +94,10 @@
    "source_url": "https://docs.ndw.nu/en/data-uitwisseling/interface-beschrijvingen/dafne-api/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-11-29T18:08:00Z",
-   "dynamic_ts": "2026-11-29T18:08:00Z",
-   "locations": 73464,
-   "evses": 187817
+   "static_ts": "2026-11-30T00:05:00Z",
+   "dynamic_ts": "2026-11-30T00:05:00Z",
+   "locations": 74415,
+   "evses": 190268
   }
  ]
 }
