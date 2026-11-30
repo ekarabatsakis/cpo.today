@@ -1,28 +1,28 @@
 {
  "static": {
-  "sha256": "1512c5b568f768fd0ff5aa9640e405b220980a4886f7af7b31d7895e98928dde",
+  "sha256": "1cd2689f43da711647544f1f8474c073f11fbc99a8270232be7cbd085b028b70",
   "etag": null,
-  "last_modified": "Mon, 30 Nov 2026 08:04:27 GMT",
-  "body_bytes": 5490476,
-  "json_bytes": 5490476,
+  "last_modified": "Mon, 30 Nov 2026 21:20:13 GMT",
+  "body_bytes": 5494208,
+  "json_bytes": 5494208,
   "next_check": null,
-  "structure": "0956d2847074aa1109d7712e2aa71e4edf4f74c47e9eeaee261f703f9c83346a",
-  "fetched": "2026-11-30T08:04:26Z",
-  "source_ts": "2026-11-30T08:04:27Z",
-  "locations": 3664,
-  "evses": 10974,
+  "structure": "136320a3629f486624d486448ede7c6662d036bf574ed71f620b7063d8b41b19",
+  "fetched": "2026-11-30T21:20:12Z",
+  "source_ts": "2026-11-30T21:20:13Z",
+  "locations": 3666,
+  "evses": 10977,
   "dropped": 0
  },
  "dynamic": {
-  "sha256": "1512c5b568f768fd0ff5aa9640e405b220980a4886f7af7b31d7895e98928dde",
-  "fetched": "2026-11-30T08:04:26Z",
-  "source_ts": "2026-11-30T08:04:27Z",
-  "evses": 8489,
+  "sha256": "1cd2689f43da711647544f1f8474c073f11fbc99a8270232be7cbd085b028b70",
+  "fetched": "2026-11-30T21:20:12Z",
+  "source_ts": "2026-11-30T21:20:13Z",
+  "evses": 8492,
   "orphan_evses": 0,
   "missing_evses": 0,
-  "changes": 2003,
-  "tariffs": 389,
-  "tariffed_connectors": 7809
+  "changes": 2056,
+  "tariffs": 390,
+  "tariffed_connectors": 7812
  },
  "country": "BE",
  "country_name": "Belgium",
@@ -31,14 +31,14 @@
  "source_url": "https://transportdata.be/dataset/road-public-charging-network",
  "licence": "Open data (transportdata.be)",
  "pipeline_version": "0.1.0",
- "last_run": "2026-11-30T08:04:26Z",
+ "last_run": "2026-11-30T21:20:12Z",
  "warnings": [],
  "part0": {},
  "tariffs": {
-  "fetched": "2026-11-30T08:04:26Z",
-  "last_modified": "Mon, 30 Nov 2026 08:04:32 GMT",
-  "body_bytes": 6008468,
-  "json_bytes": 6008468,
-  "count": 17860
+  "fetched": "2026-11-30T21:20:12Z",
+  "last_modified": "Mon, 30 Nov 2026 21:20:17 GMT",
+  "body_bytes": 6013662,
+  "json_bytes": 6013662,
+  "count": 17875
  }
 }
