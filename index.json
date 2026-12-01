@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T21:20:21Z",
+ "generated": "2026-12-01T10:02:16Z",
  "countries": [
   {
    "code": "BE",
@@ -10,10 +10,10 @@
    "source_url": "https://transportdata.be/dataset/road-public-charging-network",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-11-30T21:20:13Z",
-   "dynamic_ts": "2026-11-30T21:20:13Z",
-   "locations": 3666,
-   "evses": 10977
+   "static_ts": "2026-12-01T10:01:52Z",
+   "dynamic_ts": "2026-12-01T10:01:52Z",
+   "locations": 3665,
+   "evses": 10978
   },
   {
    "code": "CY",
@@ -24,7 +24,7 @@
    "source_url": "https://www.traffic4cyprus.org.cy/en_AU/dataset/electricvehiclecharges",
    "refresh_minutes": 1440,
    "live": false,
-   "static_ts": "2026-11-30T08:04:50Z",
+   "static_ts": "2026-12-01T10:02:16Z",
    "dynamic_ts": null,
    "locations": 171,
    "evses": 203
@@ -38,10 +38,10 @@
    "source_url": "https://transport.data.gouv.fr/datasets?locale=en&type=charging-stations",
    "refresh_minutes": 1440,
    "live": false,
-   "static_ts": "2026-11-30T04:54:17Z",
+   "static_ts": "2026-12-01T04:50:09Z",
    "dynamic_ts": null,
-   "locations": 48357,
-   "evses": 153933
+   "locations": 48368,
+   "evses": 154003
   },
   {
    "code": "GR",
@@ -52,10 +52,10 @@
    "source_url": "https://electrokinisi.yme.gov.gr/public/HelpMyfah/PublicData/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-11-30T02:38:18Z",
-   "dynamic_ts": "2026-11-30T21:16:47Z",
-   "locations": 4366,
-   "evses": 10226
+   "static_ts": "2026-12-01T02:38:11Z",
+   "dynamic_ts": "2026-12-01T09:56:47Z",
+   "locations": 4369,
+   "evses": 10234
   },
   {
    "code": "LT",
@@ -80,8 +80,8 @@
    "source_url": "https://data.public.lu/en/pages/topics/transport-charging-points-points-de-charge/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-11-30T21:20:18Z",
-   "dynamic_ts": "2026-11-30T21:20:18Z",
+   "static_ts": "2026-12-01T10:01:59Z",
+   "dynamic_ts": "2026-12-01T10:01:59Z",
    "locations": 743,
    "evses": 3065
   },
@@ -94,10 +94,10 @@
    "source_url": "https://docs.ndw.nu/en/data-uitwisseling/interface-beschrijvingen/dafne-api/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-11-30T21:19:00Z",
-   "dynamic_ts": "2026-11-30T21:19:00Z",
-   "locations": 74483,
-   "evses": 190459
+   "static_ts": "2026-12-01T10:01:00Z",
+   "dynamic_ts": "2026-12-01T10:01:00Z",
+   "locations": 75235,
+   "evses": 192044
   }
  ]
 }
