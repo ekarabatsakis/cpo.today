@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T22:49:13Z",
+ "generated": "2026-12-05T03:54:53Z",
  "countries": [
   {
    "code": "BE",
@@ -10,8 +10,8 @@
    "source_url": "https://transportdata.be/dataset/road-public-charging-network",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-04T22:48:49Z",
-   "dynamic_ts": "2026-12-04T22:48:49Z",
+   "static_ts": "2026-12-05T03:54:41Z",
+   "dynamic_ts": "2026-12-05T03:54:41Z",
    "locations": 3669,
    "evses": 10987
   },
@@ -52,10 +52,10 @@
    "source_url": "https://electrokinisi.yme.gov.gr/public/HelpMyfah/PublicData/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-04T02:38:06Z",
-   "dynamic_ts": "2026-12-04T22:46:49Z",
-   "locations": 4369,
-   "evses": 10223
+   "static_ts": "2026-12-05T02:38:12Z",
+   "dynamic_ts": "2026-12-05T03:46:48Z",
+   "locations": 4371,
+   "evses": 10232
   },
   {
    "code": "LT",
@@ -66,8 +66,8 @@
    "source_url": "https://ev.vialietuva.lt/en/data-provision",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-04T22:48:21Z",
-   "dynamic_ts": "2026-12-04T22:48:21Z",
+   "static_ts": "2026-12-05T03:54:08Z",
+   "dynamic_ts": "2026-12-05T03:54:08Z",
    "locations": 1986,
    "evses": 5783
   },
@@ -80,8 +80,8 @@
    "source_url": "https://data.public.lu/en/pages/topics/transport-charging-points-points-de-charge/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-04T22:48:54Z",
-   "dynamic_ts": "2026-12-04T22:48:54Z",
+   "static_ts": "2026-12-05T03:54:48Z",
+   "dynamic_ts": "2026-12-05T03:54:48Z",
    "locations": 743,
    "evses": 3065
   },
@@ -94,10 +94,10 @@
    "source_url": "https://docs.ndw.nu/en/data-uitwisseling/interface-beschrijvingen/dafne-api/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-04T22:48:00Z",
-   "dynamic_ts": "2026-12-04T22:48:00Z",
-   "locations": 74935,
-   "evses": 191003
+   "static_ts": "2026-12-05T03:54:00Z",
+   "dynamic_ts": "2026-12-05T03:54:00Z",
+   "locations": 74996,
+   "evses": 191134
   }
  ]
 }
