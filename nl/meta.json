@@ -1,28 +1,28 @@
 {
  "static": {
-  "sha256": "49f40491be68878b7f8d17e9b9584d453aaab0e2fa3ab9d9ff33ae2201933c60",
-  "etag": "\"fec436-661daf15c15da\"",
-  "last_modified": "Sat, 05 Dec 2026 03:54:00 GMT",
-  "body_bytes": 16696374,
-  "json_bytes": 191145834,
+  "sha256": "5bf965061ce2902ba7b80f9dfe6c8d64c8add44b879c0cb8dea3d88539d59307",
+  "etag": "\"fe080b-661e28748030b\"",
+  "last_modified": "Sat, 05 Dec 2026 12:57:00 GMT",
+  "body_bytes": 16648203,
+  "json_bytes": 191246499,
   "next_check": null,
-  "structure": "92283ad1d5d41d08c3f9d41d8bb3d224b3f0d8bddd1e6dd74c3ec548c309e12e",
-  "fetched": "2026-12-05T03:54:19Z",
-  "source_ts": "2026-12-05T03:54:00Z",
-  "locations": 74996,
-  "evses": 191134,
-  "dropped": 1872
+  "structure": "9642adb6d521cb668b7b4672a50ebb494a820a1e52456f1c917e62a4ddd63e2c",
+  "fetched": "2026-12-05T12:57:56Z",
+  "source_ts": "2026-12-05T12:57:00Z",
+  "locations": 75017,
+  "evses": 191172,
+  "dropped": 1880
  },
  "dynamic": {
-  "sha256": "49f40491be68878b7f8d17e9b9584d453aaab0e2fa3ab9d9ff33ae2201933c60",
-  "fetched": "2026-12-05T03:54:19Z",
-  "source_ts": "2026-12-05T03:54:00Z",
-  "evses": 195537,
-  "orphan_evses": 4403,
+  "sha256": "5bf965061ce2902ba7b80f9dfe6c8d64c8add44b879c0cb8dea3d88539d59307",
+  "fetched": "2026-12-05T12:57:56Z",
+  "source_ts": "2026-12-05T12:57:00Z",
+  "evses": 195637,
+  "orphan_evses": 4465,
   "missing_evses": 0,
-  "changes": 11373,
-  "tariffs": 1447,
-  "tariffed_connectors": 162369
+  "changes": 48639,
+  "tariffs": 1448,
+  "tariffed_connectors": 162474
  },
  "country": "NL",
  "country_name": "Netherlands",
@@ -31,13 +31,13 @@
  "source_url": "https://docs.ndw.nu/en/data-uitwisseling/interface-beschrijvingen/dafne-api/",
  "licence": "NDW open data",
  "pipeline_version": "0.1.0",
- "last_run": "2026-12-05T03:54:19Z",
+ "last_run": "2026-12-05T12:57:56Z",
  "warnings": [],
  "tariffs": {
-  "fetched": "2026-12-05T03:54:19Z",
-  "last_modified": "Sat, 05 Dec 2026 01:27:00 GMT",
-  "body_bytes": 4560180,
-  "json_bytes": 92972661,
-  "count": 109624
+  "fetched": "2026-12-05T12:57:56Z",
+  "last_modified": "Sat, 05 Dec 2026 12:56:00 GMT",
+  "body_bytes": 4561545,
+  "json_bytes": 93012254,
+  "count": 109627
  }
 }
