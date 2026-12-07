@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:00:34Z",
+ "generated": "2026-12-07T09:44:52Z",
  "countries": [
   {
    "code": "BE",
@@ -10,8 +10,8 @@
    "source_url": "https://transportdata.be/dataset/road-public-charging-network",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-07T01:00:22Z",
-   "dynamic_ts": "2026-12-07T01:00:22Z",
+   "static_ts": "2026-12-07T09:44:43Z",
+   "dynamic_ts": "2026-12-07T09:44:43Z",
    "locations": 3668,
    "evses": 10986
   },
@@ -52,8 +52,8 @@
    "source_url": "https://electrokinisi.yme.gov.gr/public/HelpMyfah/PublicData/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-06T02:38:01Z",
-   "dynamic_ts": "2026-12-07T00:56:45Z",
+   "static_ts": "2026-12-07T02:37:55Z",
+   "dynamic_ts": "2026-12-07T09:36:46Z",
    "locations": 4372,
    "evses": 10233
   },
@@ -80,8 +80,8 @@
    "source_url": "https://data.public.lu/en/pages/topics/transport-charging-points-points-de-charge/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-07T01:00:28Z",
-   "dynamic_ts": "2026-12-07T01:00:28Z",
+   "static_ts": "2026-12-07T09:44:49Z",
+   "dynamic_ts": "2026-12-07T09:44:49Z",
    "locations": 743,
    "evses": 3065
   },
@@ -94,10 +94,10 @@
    "source_url": "https://docs.ndw.nu/en/data-uitwisseling/interface-beschrijvingen/dafne-api/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-07T01:00:00Z",
-   "dynamic_ts": "2026-12-07T01:00:00Z",
-   "locations": 76127,
-   "evses": 193975
+   "static_ts": "2026-12-07T09:44:00Z",
+   "dynamic_ts": "2026-12-07T09:44:00Z",
+   "locations": 75215,
+   "evses": 191523
   }
  ]
 }
