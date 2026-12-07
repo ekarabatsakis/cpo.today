@@ -14,19 +14,19 @@
   "dropped": 0
  },
  "dynamic": {
-  "sha256": "e9d15d33dc44bd44a7798f4ef0538e3c00f936a1eb5151b352fe68667785676b",
-  "etag": "\"ce414f7a2e86dd1:0\"",
-  "last_modified": "Mon, 07 Dec 2026 09:36:46 GMT",
-  "body_bytes": 730423,
-  "json_bytes": 26746158,
-  "fetched": "2026-12-07T09:42:55Z",
-  "source_ts": "2026-12-07T09:36:46Z",
-  "evses": 10236,
-  "orphan_evses": 3,
-  "missing_evses": 0,
-  "changes": 1175,
-  "tariffs": 99,
-  "tariffed_connectors": 4786
+  "sha256": "910dec772a8856e709342f7d74c08da5ecc10f6a29bb826dec2aa37647e43dd1",
+  "etag": "\"cd19608a186dd1:0\"",
+  "last_modified": "Mon, 07 Dec 2026 23:16:47 GMT",
+  "body_bytes": 850585,
+  "json_bytes": 36526817,
+  "fetched": "2026-12-07T23:22:45Z",
+  "source_ts": "2026-12-07T23:16:47Z",
+  "evses": 10238,
+  "orphan_evses": 7,
+  "missing_evses": 2,
+  "changes": 1228,
+  "tariffs": 101,
+  "tariffed_connectors": 8448
  },
  "country": "GR",
  "country_name": "Greece",
@@ -34,7 +34,7 @@
  "source_name": "MYFAH - Hellenic Ministry of Infrastructure and Transport",
  "source_url": "https://electrokinisi.yme.gov.gr/public/HelpMyfah/PublicData/",
  "pipeline_version": "0.1.0",
- "last_run": "2026-12-07T09:42:55Z",
+ "last_run": "2026-12-07T23:22:45Z",
  "warnings": [],
  "licence": "Public data of the Hellenic Ministry of Infrastructure and Transport"
 }

@@ -1,28 +1,28 @@
 {
  "static": {
-  "sha256": "ff0de0e78bc5d89c5a17f7400b23901af8b4756d950b3d4493b75796b65e1ec5",
+  "sha256": "3c08b585e9d3470baa5c51cecbef2bff5e691d9bfc80f6ce2c4cd1ce8d48f903",
   "etag": null,
-  "last_modified": "Mon, 07 Dec 2026 09:44:43 GMT",
-  "body_bytes": 5497875,
-  "json_bytes": 5497875,
+  "last_modified": "Mon, 07 Dec 2026 23:24:08 GMT",
+  "body_bytes": 5500155,
+  "json_bytes": 5500155,
   "next_check": null,
-  "structure": "d94c609a93e4dbff6433dc5dcf430ced1a10f1cbd07ca5798dd181ab37a9d2f8",
-  "fetched": "2026-12-07T09:44:42Z",
-  "source_ts": "2026-12-07T09:44:43Z",
+  "structure": "7b3d741bfb94ee49e2898d9252c861c451c5809a505cf22597533e719a43592f",
+  "fetched": "2026-12-07T23:24:05Z",
+  "source_ts": "2026-12-07T23:24:08Z",
   "locations": 3668,
-  "evses": 10986,
+  "evses": 10988,
   "dropped": 0
  },
  "dynamic": {
-  "sha256": "ff0de0e78bc5d89c5a17f7400b23901af8b4756d950b3d4493b75796b65e1ec5",
-  "fetched": "2026-12-07T09:44:42Z",
-  "source_ts": "2026-12-07T09:44:43Z",
-  "evses": 8501,
+  "sha256": "3c08b585e9d3470baa5c51cecbef2bff5e691d9bfc80f6ce2c4cd1ce8d48f903",
+  "fetched": "2026-12-07T23:24:05Z",
+  "source_ts": "2026-12-07T23:24:08Z",
+  "evses": 8503,
   "orphan_evses": 0,
   "missing_evses": 0,
-  "changes": 2209,
+  "changes": 2240,
   "tariffs": 393,
-  "tariffed_connectors": 7821
+  "tariffed_connectors": 7823
  },
  "country": "BE",
  "country_name": "Belgium",
@@ -31,14 +31,14 @@
  "source_url": "https://transportdata.be/dataset/road-public-charging-network",
  "licence": "Open data (transportdata.be)",
  "pipeline_version": "0.1.0",
- "last_run": "2026-12-07T09:44:42Z",
+ "last_run": "2026-12-07T23:24:05Z",
  "warnings": [],
  "part0": {},
  "tariffs": {
-  "fetched": "2026-12-07T09:44:42Z",
-  "last_modified": "Mon, 07 Dec 2026 09:44:48 GMT",
-  "body_bytes": 6137282,
-  "json_bytes": 6137282,
-  "count": 17943
+  "fetched": "2026-12-07T23:24:05Z",
+  "last_modified": "Mon, 07 Dec 2026 23:24:13 GMT",
+  "body_bytes": 6173807,
+  "json_bytes": 6173807,
+  "count": 17951
  }
 }
