@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T23:24:18Z",
+ "generated": "2026-12-08T08:29:08Z",
  "countries": [
   {
    "code": "BE",
@@ -10,8 +10,8 @@
    "source_url": "https://transportdata.be/dataset/road-public-charging-network",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-07T23:24:08Z",
-   "dynamic_ts": "2026-12-07T23:24:08Z",
+   "static_ts": "2026-12-08T08:28:44Z",
+   "dynamic_ts": "2026-12-08T08:28:44Z",
    "locations": 3668,
    "evses": 10988
   },
@@ -24,7 +24,7 @@
    "source_url": "https://www.traffic4cyprus.org.cy/en_AU/dataset/electricvehiclecharges",
    "refresh_minutes": 1440,
    "live": false,
-   "static_ts": "2026-12-07T01:00:34Z",
+   "static_ts": "2026-12-08T08:29:08Z",
    "dynamic_ts": null,
    "locations": 171,
    "evses": 203
@@ -38,10 +38,10 @@
    "source_url": "https://transport.data.gouv.fr/datasets?locale=en&type=charging-stations",
    "refresh_minutes": 1440,
    "live": false,
-   "static_ts": "2026-12-05T05:16:25Z",
+   "static_ts": "2026-12-08T05:27:29Z",
    "dynamic_ts": null,
-   "locations": 57348,
-   "evses": 167496
+   "locations": 57364,
+   "evses": 167501
   },
   {
    "code": "GR",
@@ -52,10 +52,10 @@
    "source_url": "https://electrokinisi.yme.gov.gr/public/HelpMyfah/PublicData/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-07T02:37:55Z",
-   "dynamic_ts": "2026-12-07T23:16:47Z",
-   "locations": 4372,
-   "evses": 10233
+   "static_ts": "2026-12-08T02:37:59Z",
+   "dynamic_ts": "2026-12-08T08:26:47Z",
+   "locations": 4375,
+   "evses": 10238
   },
   {
    "code": "LT",
@@ -66,8 +66,8 @@
    "source_url": "https://ev.vialietuva.lt/en/data-provision",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-07T23:22:48Z",
-   "dynamic_ts": "2026-12-07T23:22:48Z",
+   "static_ts": "2026-12-08T08:27:09Z",
+   "dynamic_ts": "2026-12-08T08:27:09Z",
    "locations": 1976,
    "evses": 5739
   },
@@ -80,8 +80,8 @@
    "source_url": "https://data.public.lu/en/pages/topics/transport-charging-points-points-de-charge/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-07T23:24:14Z",
-   "dynamic_ts": "2026-12-07T23:24:14Z",
+   "static_ts": "2026-12-08T08:28:50Z",
+   "dynamic_ts": "2026-12-08T08:28:50Z",
    "locations": 743,
    "evses": 3065
   },
@@ -94,10 +94,10 @@
    "source_url": "https://docs.ndw.nu/en/data-uitwisseling/interface-beschrijvingen/dafne-api/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-07T23:23:00Z",
-   "dynamic_ts": "2026-12-07T23:23:00Z",
-   "locations": 74465,
-   "evses": 190021
+   "static_ts": "2026-12-08T08:28:00Z",
+   "dynamic_ts": "2026-12-08T08:28:00Z",
+   "locations": 75299,
+   "evses": 192265
   }
  ]
 }
