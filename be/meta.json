@@ -1,28 +1,28 @@
 {
  "static": {
-  "sha256": "4d9a1008c87da7bd15db08ce7f7cdf2123673d9f045afa2b01078f1ae025b969",
+  "sha256": "ce446d65ea887405fc9b27febe7ad630004c8b676129bbf8616ddc72e93845b9",
   "etag": null,
-  "last_modified": "Wed, 09 Dec 2026 05:10:22 GMT",
-  "body_bytes": 5502448,
-  "json_bytes": 5502448,
+  "last_modified": "Wed, 09 Dec 2026 18:57:06 GMT",
+  "body_bytes": 5501210,
+  "json_bytes": 5501210,
   "next_check": null,
-  "structure": "56b5099f975e66ce639792aabe6904210c59e41b18b55d4b74d05c0e538f85ff",
-  "fetched": "2026-12-09T05:10:20Z",
-  "source_ts": "2026-12-09T05:10:22Z",
+  "structure": "9758dca112849ea09121b92c94cfc76e9d5adab436cd9c9dc3a1a54e26412084",
+  "fetched": "2026-12-09T18:57:04Z",
+  "source_ts": "2026-12-09T18:57:06Z",
   "locations": 3669,
-  "evses": 10992,
+  "evses": 10989,
   "dropped": 0
  },
  "dynamic": {
-  "sha256": "4d9a1008c87da7bd15db08ce7f7cdf2123673d9f045afa2b01078f1ae025b969",
-  "fetched": "2026-12-09T05:10:20Z",
-  "source_ts": "2026-12-09T05:10:22Z",
-  "evses": 8507,
+  "sha256": "ce446d65ea887405fc9b27febe7ad630004c8b676129bbf8616ddc72e93845b9",
+  "fetched": "2026-12-09T18:57:04Z",
+  "source_ts": "2026-12-09T18:57:06Z",
+  "evses": 8504,
   "orphan_evses": 0,
   "missing_evses": 0,
-  "changes": 307,
+  "changes": 731,
   "tariffs": 393,
-  "tariffed_connectors": 7827
+  "tariffed_connectors": 7824
  },
  "country": "BE",
  "country_name": "Belgium",
@@ -31,14 +31,14 @@
  "source_url": "https://transportdata.be/dataset/road-public-charging-network",
  "licence": "Open data (transportdata.be)",
  "pipeline_version": "0.1.0",
- "last_run": "2026-12-09T05:10:20Z",
+ "last_run": "2026-12-09T18:57:04Z",
  "warnings": [],
  "part0": {},
  "tariffs": {
-  "fetched": "2026-12-09T05:10:20Z",
-  "last_modified": "Wed, 09 Dec 2026 05:10:27 GMT",
-  "body_bytes": 6196345,
-  "json_bytes": 6196345,
-  "count": 17970
+  "fetched": "2026-12-09T18:57:04Z",
+  "last_modified": "Wed, 09 Dec 2026 18:57:11 GMT",
+  "body_bytes": 6198603,
+  "json_bytes": 6198603,
+  "count": 17978
  }
 }
