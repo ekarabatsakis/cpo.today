@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T01:30:27Z",
+ "generated": "2026-12-11T17:04:21Z",
  "countries": [
   {
    "code": "BE",
@@ -10,10 +10,10 @@
    "source_url": "https://transportdata.be/dataset/road-public-charging-network",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-11T01:30:05Z",
-   "dynamic_ts": "2026-12-11T01:30:05Z",
-   "locations": 3673,
-   "evses": 10997
+   "static_ts": "2026-12-11T17:04:12Z",
+   "dynamic_ts": "2026-12-11T17:04:12Z",
+   "locations": 3674,
+   "evses": 11001
   },
   {
    "code": "CY",
@@ -52,10 +52,10 @@
    "source_url": "https://electrokinisi.yme.gov.gr/public/HelpMyfah/PublicData/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-10T02:37:56Z",
-   "dynamic_ts": "2026-12-11T01:26:46Z",
-   "locations": 4380,
-   "evses": 10230
+   "static_ts": "2026-12-11T02:37:57Z",
+   "dynamic_ts": "2026-12-11T16:56:46Z",
+   "locations": 4391,
+   "evses": 10257
   },
   {
    "code": "LT",
@@ -66,10 +66,10 @@
    "source_url": "https://ev.vialietuva.lt/en/data-provision",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-11T01:29:36Z",
-   "dynamic_ts": "2026-12-11T01:29:36Z",
-   "locations": 1977,
-   "evses": 5740
+   "static_ts": "2026-12-11T17:03:41Z",
+   "dynamic_ts": "2026-12-11T17:03:41Z",
+   "locations": 1980,
+   "evses": 5743
   },
   {
    "code": "LU",
@@ -80,10 +80,10 @@
    "source_url": "https://data.public.lu/en/pages/topics/transport-charging-points-points-de-charge/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-11T01:30:10Z",
-   "dynamic_ts": "2026-12-11T01:30:10Z",
-   "locations": 744,
-   "evses": 3067
+   "static_ts": "2026-12-11T17:04:18Z",
+   "dynamic_ts": "2026-12-11T17:04:18Z",
+   "locations": 743,
+   "evses": 3065
   },
   {
    "code": "NL",
@@ -94,10 +94,10 @@
    "source_url": "https://docs.ndw.nu/en/data-uitwisseling/interface-beschrijvingen/dafne-api/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-11T01:29:00Z",
-   "dynamic_ts": "2026-12-11T01:29:00Z",
-   "locations": 88079,
-   "evses": 221312
+   "static_ts": "2026-12-11T17:03:00Z",
+   "dynamic_ts": "2026-12-11T17:03:00Z",
+   "locations": 87090,
+   "evses": 218771
   }
  ]
 }
