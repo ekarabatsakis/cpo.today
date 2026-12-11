@@ -1,28 +1,28 @@
 {
  "static": {
-  "sha256": "8d90496e44eeaa926c17351a1a25d63b6769f33bbc1660a3c98aae6e604260ac",
+  "sha256": "9b166302eec1d15f0874a85e4c8bbee87020f29c7e93be73d7bf3432468fdcb8",
   "etag": null,
-  "last_modified": "Thu, 10 Dec 2026 08:07:31 GMT",
-  "body_bytes": 5501525,
-  "json_bytes": 5501525,
+  "last_modified": "Fri, 11 Dec 2026 01:30:05 GMT",
+  "body_bytes": 5506752,
+  "json_bytes": 5506752,
   "next_check": null,
-  "structure": "913af4df9f498c05a21051b26d2767c6f3e81d0b36f3037cd344f4f6cda22a37",
-  "fetched": "2026-12-10T08:07:30Z",
-  "source_ts": "2026-12-10T08:07:31Z",
-  "locations": 3670,
-  "evses": 10991,
+  "structure": "8621575d5986e58d918bfeef77d2daf8f41dcea46cf238a79c8e8426d51f9e35",
+  "fetched": "2026-12-11T01:30:03Z",
+  "source_ts": "2026-12-11T01:30:05Z",
+  "locations": 3673,
+  "evses": 10997,
   "dropped": 0
  },
  "dynamic": {
-  "sha256": "8d90496e44eeaa926c17351a1a25d63b6769f33bbc1660a3c98aae6e604260ac",
-  "fetched": "2026-12-10T08:07:30Z",
-  "source_ts": "2026-12-10T08:07:31Z",
-  "evses": 8506,
+  "sha256": "9b166302eec1d15f0874a85e4c8bbee87020f29c7e93be73d7bf3432468fdcb8",
+  "fetched": "2026-12-11T01:30:03Z",
+  "source_ts": "2026-12-11T01:30:05Z",
+  "evses": 8512,
   "orphan_evses": 0,
   "missing_evses": 0,
-  "changes": 1716,
+  "changes": 1784,
   "tariffs": 392,
-  "tariffed_connectors": 7826
+  "tariffed_connectors": 7832
  },
  "country": "BE",
  "country_name": "Belgium",
@@ -31,14 +31,14 @@
  "source_url": "https://transportdata.be/dataset/road-public-charging-network",
  "licence": "Open data (transportdata.be)",
  "pipeline_version": "0.1.0",
- "last_run": "2026-12-10T08:07:30Z",
+ "last_run": "2026-12-11T01:30:03Z",
  "warnings": [],
  "part0": {},
  "tariffs": {
-  "fetched": "2026-12-10T08:07:30Z",
-  "last_modified": "Thu, 10 Dec 2026 08:07:37 GMT",
-  "body_bytes": 6174909,
-  "json_bytes": 6174909,
-  "count": 17984
+  "fetched": "2026-12-11T01:30:03Z",
+  "last_modified": "Fri, 11 Dec 2026 01:30:09 GMT",
+  "body_bytes": 6190667,
+  "json_bytes": 6190667,
+  "count": 18008
  }
 }
