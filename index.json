@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T13:54:06Z",
+ "generated": "2026-12-14T04:51:23Z",
  "countries": [
   {
    "code": "BE",
@@ -10,8 +10,8 @@
    "source_url": "https://transportdata.be/dataset/road-public-charging-network",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-13T13:53:46Z",
-   "dynamic_ts": "2026-12-13T13:53:46Z",
+   "static_ts": "2026-12-14T04:51:11Z",
+   "dynamic_ts": "2026-12-14T04:51:11Z",
    "locations": 3676,
    "evses": 11004
   },
@@ -52,8 +52,8 @@
    "source_url": "https://electrokinisi.yme.gov.gr/public/HelpMyfah/PublicData/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-13T02:38:01Z",
-   "dynamic_ts": "2026-12-13T13:46:50Z",
+   "static_ts": "2026-12-14T02:38:00Z",
+   "dynamic_ts": "2026-12-14T04:46:50Z",
    "locations": 4392,
    "evses": 10263
   },
@@ -66,10 +66,10 @@
    "source_url": "https://ev.vialietuva.lt/en/data-provision",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-13T13:53:18Z",
-   "dynamic_ts": "2026-12-13T13:53:18Z",
-   "locations": 1980,
-   "evses": 5774
+   "static_ts": "2026-12-14T04:50:39Z",
+   "dynamic_ts": "2026-12-14T04:50:39Z",
+   "locations": 1973,
+   "evses": 5747
   },
   {
    "code": "LU",
@@ -80,8 +80,8 @@
    "source_url": "https://data.public.lu/en/pages/topics/transport-charging-points-points-de-charge/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-13T13:53:51Z",
-   "dynamic_ts": "2026-12-13T13:53:51Z",
+   "static_ts": "2026-12-14T04:51:18Z",
+   "dynamic_ts": "2026-12-14T04:51:18Z",
    "locations": 743,
    "evses": 3065
   },
@@ -94,10 +94,10 @@
    "source_url": "https://docs.ndw.nu/en/data-uitwisseling/interface-beschrijvingen/dafne-api/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-13T13:53:00Z",
-   "dynamic_ts": "2026-12-13T13:53:00Z",
-   "locations": 88428,
-   "evses": 223563
+   "static_ts": "2026-12-14T04:50:00Z",
+   "dynamic_ts": "2026-12-14T04:50:00Z",
+   "locations": 88472,
+   "evses": 223630
   }
  ]
 }
