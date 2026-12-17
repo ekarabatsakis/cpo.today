@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T00:30:49Z",
+ "generated": "2026-12-17T06:29:35Z",
  "countries": [
   {
    "code": "BE",
@@ -10,8 +10,8 @@
    "source_url": "https://transportdata.be/dataset/road-public-charging-network",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-17T00:30:39Z",
-   "dynamic_ts": "2026-12-17T00:30:39Z",
+   "static_ts": "2026-12-17T06:29:24Z",
+   "dynamic_ts": "2026-12-17T06:29:24Z",
    "locations": 3682,
    "evses": 11024
   },
@@ -52,10 +52,10 @@
    "source_url": "https://electrokinisi.yme.gov.gr/public/HelpMyfah/PublicData/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-16T02:38:02Z",
-   "dynamic_ts": "2026-12-17T00:26:47Z",
-   "locations": 4397,
-   "evses": 10277
+   "static_ts": "2026-12-17T02:38:03Z",
+   "dynamic_ts": "2026-12-17T06:26:48Z",
+   "locations": 4398,
+   "evses": 10279
   },
   {
    "code": "LT",
@@ -66,8 +66,8 @@
    "source_url": "https://ev.vialietuva.lt/en/data-provision",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-17T00:30:07Z",
-   "dynamic_ts": "2026-12-17T00:30:07Z",
+   "static_ts": "2026-12-17T06:28:54Z",
+   "dynamic_ts": "2026-12-17T06:28:54Z",
    "locations": 1976,
    "evses": 5757
   },
@@ -80,8 +80,8 @@
    "source_url": "https://data.public.lu/en/pages/topics/transport-charging-points-points-de-charge/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-17T00:30:45Z",
-   "dynamic_ts": "2026-12-17T00:30:45Z",
+   "static_ts": "2026-12-17T06:29:29Z",
+   "dynamic_ts": "2026-12-17T06:29:29Z",
    "locations": 748,
    "evses": 3155
   },
@@ -94,10 +94,10 @@
    "source_url": "https://docs.ndw.nu/en/data-uitwisseling/interface-beschrijvingen/dafne-api/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-17T00:30:00Z",
-   "dynamic_ts": "2026-12-17T00:30:00Z",
-   "locations": 88587,
-   "evses": 223901
+   "static_ts": "2026-12-17T06:29:00Z",
+   "dynamic_ts": "2026-12-17T06:29:00Z",
+   "locations": 88498,
+   "evses": 223771
   }
  ]
 }
