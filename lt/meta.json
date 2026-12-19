@@ -1,30 +1,30 @@
 {
  "static": {
-  "sha256": "fb40168101aaec0978b781f57456e27a6e0910beb163141eac1fb55679de1aca",
+  "sha256": "f76e823119529496562f21ebf1b8b6d9d4de5ac7ba8e5a813d9a97f50a1a6dae",
   "pages": 1,
-  "body_bytes": 4370646,
+  "body_bytes": 4370485,
   "total_count": 3344,
   "next_check": null,
-  "structure": "43a24ac35648832252c7e200733e952b26b0aec7207dc8af1293401d50f343be",
-  "fetched": "2026-12-19T20:30:25Z",
-  "source_ts": "2026-12-19T20:30:25Z",
-  "locations": 1987,
-  "evses": 5776,
+  "structure": "f77094dce70bc1e5fb958c1000985644e60b356eae7c399b8cf6320008d52d56",
+  "fetched": "2026-12-19T23:24:42Z",
+  "source_ts": "2026-12-19T23:24:42Z",
+  "locations": 1986,
+  "evses": 5778,
   "dropped": 0
  },
  "dynamic": {
-  "sha256": "fb40168101aaec0978b781f57456e27a6e0910beb163141eac1fb55679de1aca",
-  "fetched": "2026-12-19T20:30:25Z",
-  "source_ts": "2026-12-19T20:30:25Z",
-  "evses": 5776,
+  "sha256": "f76e823119529496562f21ebf1b8b6d9d4de5ac7ba8e5a813d9a97f50a1a6dae",
+  "fetched": "2026-12-19T23:24:42Z",
+  "source_ts": "2026-12-19T23:24:42Z",
+  "evses": 5778,
   "orphan_evses": 0,
   "missing_evses": 0,
-  "changes": 434,
+  "changes": 264,
   "tariffs": 113,
-  "tariffed_connectors": 5718
+  "tariffed_connectors": 5720
  },
  "tariffs": {
-  "fetched": "2026-12-19T20:30:25Z",
+  "fetched": "2026-12-19T23:24:42Z",
   "last_modified": null,
   "body_bytes": 1978787,
   "json_bytes": 1978787,
@@ -37,6 +37,6 @@
  "source_url": "https://ev.vialietuva.lt/en/data-provision",
  "licence": "Open data of Via Lietuva (Lithuanian Road Administration)",
  "pipeline_version": "0.1.0",
- "last_run": "2026-12-19T20:30:25Z",
+ "last_run": "2026-12-19T23:24:42Z",
  "warnings": []
 }
