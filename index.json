@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T01:36:58Z",
+ "generated": "2026-12-19T06:57:46Z",
  "countries": [
   {
    "code": "BE",
@@ -10,8 +10,8 @@
    "source_url": "https://transportdata.be/dataset/road-public-charging-network",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-19T01:36:48Z",
-   "dynamic_ts": "2026-12-19T01:36:48Z",
+   "static_ts": "2026-12-19T06:57:34Z",
+   "dynamic_ts": "2026-12-19T06:57:34Z",
    "locations": 3684,
    "evses": 11033
   },
@@ -52,10 +52,10 @@
    "source_url": "https://electrokinisi.yme.gov.gr/public/HelpMyfah/PublicData/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-18T02:38:05Z",
-   "dynamic_ts": "2026-12-19T01:26:48Z",
-   "locations": 4403,
-   "evses": 10345
+   "static_ts": "2026-12-19T02:38:03Z",
+   "dynamic_ts": "2026-12-19T06:56:48Z",
+   "locations": 4378,
+   "evses": 10273
   },
   {
    "code": "LT",
@@ -66,10 +66,10 @@
    "source_url": "https://ev.vialietuva.lt/en/data-provision",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-19T01:36:20Z",
-   "dynamic_ts": "2026-12-19T01:36:20Z",
+   "static_ts": "2026-12-19T06:57:07Z",
+   "dynamic_ts": "2026-12-19T06:57:07Z",
    "locations": 1986,
-   "evses": 5777
+   "evses": 5769
   },
   {
    "code": "LU",
@@ -80,8 +80,8 @@
    "source_url": "https://data.public.lu/en/pages/topics/transport-charging-points-points-de-charge/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-19T01:36:54Z",
-   "dynamic_ts": "2026-12-19T01:36:54Z",
+   "static_ts": "2026-12-19T06:57:41Z",
+   "dynamic_ts": "2026-12-19T06:57:41Z",
    "locations": 749,
    "evses": 3159
   },
@@ -94,10 +94,10 @@
    "source_url": "https://docs.ndw.nu/en/data-uitwisseling/interface-beschrijvingen/dafne-api/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-19T01:36:00Z",
-   "dynamic_ts": "2026-12-19T01:36:00Z",
-   "locations": 80720,
-   "evses": 204429
+   "static_ts": "2026-12-19T06:57:00Z",
+   "dynamic_ts": "2026-12-19T06:57:00Z",
+   "locations": 80722,
+   "evses": 204512
   }
  ]
 }
