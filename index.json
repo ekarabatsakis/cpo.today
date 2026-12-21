@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T01:02:59Z",
+ "generated": "2026-12-21T07:12:56Z",
  "countries": [
   {
    "code": "BE",
@@ -10,10 +10,10 @@
    "source_url": "https://transportdata.be/dataset/road-public-charging-network",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-21T01:02:47Z",
-   "dynamic_ts": "2026-12-21T01:02:47Z",
-   "locations": 3685,
-   "evses": 11034
+   "static_ts": "2026-12-21T07:12:45Z",
+   "dynamic_ts": "2026-12-21T07:12:45Z",
+   "locations": 3686,
+   "evses": 11035
   },
   {
    "code": "CY",
@@ -52,8 +52,8 @@
    "source_url": "https://electrokinisi.yme.gov.gr/public/HelpMyfah/PublicData/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-20T02:38:04Z",
-   "dynamic_ts": "2026-12-21T00:56:48Z",
+   "static_ts": "2026-12-21T02:38:04Z",
+   "dynamic_ts": "2026-12-21T07:06:59Z",
    "locations": 4378,
    "evses": 10273
   },
@@ -66,8 +66,8 @@
    "source_url": "https://ev.vialietuva.lt/en/data-provision",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-21T01:02:18Z",
-   "dynamic_ts": "2026-12-21T01:02:18Z",
+   "static_ts": "2026-12-21T07:12:14Z",
+   "dynamic_ts": "2026-12-21T07:12:14Z",
    "locations": 1981,
    "evses": 5762
   },
@@ -80,8 +80,8 @@
    "source_url": "https://data.public.lu/en/pages/topics/transport-charging-points-points-de-charge/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-21T01:02:54Z",
-   "dynamic_ts": "2026-12-21T01:02:54Z",
+   "static_ts": "2026-12-21T07:12:52Z",
+   "dynamic_ts": "2026-12-21T07:12:52Z",
    "locations": 749,
    "evses": 3161
   },
@@ -94,10 +94,10 @@
    "source_url": "https://docs.ndw.nu/en/data-uitwisseling/interface-beschrijvingen/dafne-api/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-21T01:02:00Z",
-   "dynamic_ts": "2026-12-21T01:02:00Z",
-   "locations": 80806,
-   "evses": 204658
+   "static_ts": "2026-12-21T07:12:00Z",
+   "dynamic_ts": "2026-12-21T07:12:00Z",
+   "locations": 79896,
+   "evses": 202216
   }
  ]
 }
