@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T01:47:19Z",
+ "generated": "2026-12-25T08:12:13Z",
  "countries": [
   {
    "code": "BE",
@@ -10,8 +10,8 @@
    "source_url": "https://transportdata.be/dataset/road-public-charging-network",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-25T01:47:08Z",
-   "dynamic_ts": "2026-12-25T01:47:08Z",
+   "static_ts": "2026-12-25T08:12:02Z",
+   "dynamic_ts": "2026-12-25T08:12:02Z",
    "locations": 3703,
    "evses": 11052
   },
@@ -52,10 +52,10 @@
    "source_url": "https://electrokinisi.yme.gov.gr/public/HelpMyfah/PublicData/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-24T02:38:03Z",
-   "dynamic_ts": "2026-12-25T01:36:48Z",
-   "locations": 4384,
-   "evses": 10301
+   "static_ts": "2026-12-25T02:38:07Z",
+   "dynamic_ts": "2026-12-25T08:06:51Z",
+   "locations": 4390,
+   "evses": 10317
   },
   {
    "code": "LT",
@@ -66,8 +66,8 @@
    "source_url": "https://ev.vialietuva.lt/en/data-provision",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-25T01:46:37Z",
-   "dynamic_ts": "2026-12-25T01:46:37Z",
+   "static_ts": "2026-12-25T08:11:33Z",
+   "dynamic_ts": "2026-12-25T08:11:33Z",
    "locations": 1990,
    "evses": 5778
   },
@@ -80,8 +80,8 @@
    "source_url": "https://data.public.lu/en/pages/topics/transport-charging-points-points-de-charge/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-25T01:47:14Z",
-   "dynamic_ts": "2026-12-25T01:47:14Z",
+   "static_ts": "2026-12-25T08:12:09Z",
+   "dynamic_ts": "2026-12-25T08:12:09Z",
    "locations": 751,
    "evses": 3165
   },
@@ -94,10 +94,10 @@
    "source_url": "https://docs.ndw.nu/en/data-uitwisseling/interface-beschrijvingen/dafne-api/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-25T01:46:00Z",
-   "dynamic_ts": "2026-12-25T01:46:00Z",
-   "locations": 74482,
-   "evses": 191764
+   "static_ts": "2026-12-25T08:11:00Z",
+   "dynamic_ts": "2026-12-25T08:11:00Z",
+   "locations": 73582,
+   "evses": 189391
   }
  ]
 }
