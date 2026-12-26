@@ -1,26 +1,26 @@
 {
  "static": {
-  "sha256": "52c237ee8436e9b4332984d72f40284783e118f8a22c024a993571645e22e780",
+  "sha256": "7295e890250b1da3ad9408759f8ff1708c8db2d50d89808f718b3eb387840533",
   "etag": null,
-  "last_modified": "Sat, 26 Dec 2026 14:08:37 GMT",
-  "body_bytes": 5546606,
-  "json_bytes": 5546606,
+  "last_modified": "Sat, 26 Dec 2026 18:50:24 GMT",
+  "body_bytes": 5546765,
+  "json_bytes": 5546765,
   "next_check": null,
   "structure": "d24e7effc807d4b127145f6fa50f64df6fabae067803e0c45c2ba2a930fc8e3d",
-  "fetched": "2026-12-26T14:08:35Z",
-  "source_ts": "2026-12-26T14:08:37Z",
+  "fetched": "2026-12-26T18:50:23Z",
+  "source_ts": "2026-12-26T18:50:24Z",
   "locations": 3703,
   "evses": 11052,
   "dropped": 0
  },
  "dynamic": {
-  "sha256": "52c237ee8436e9b4332984d72f40284783e118f8a22c024a993571645e22e780",
-  "fetched": "2026-12-26T14:08:35Z",
-  "source_ts": "2026-12-26T14:08:37Z",
+  "sha256": "7295e890250b1da3ad9408759f8ff1708c8db2d50d89808f718b3eb387840533",
+  "fetched": "2026-12-26T18:50:23Z",
+  "source_ts": "2026-12-26T18:50:24Z",
   "evses": 8567,
   "orphan_evses": 0,
   "missing_evses": 0,
-  "changes": 702,
+  "changes": 602,
   "tariffs": 391,
   "tariffed_connectors": 7887
  },
@@ -31,14 +31,14 @@
  "source_url": "https://transportdata.be/dataset/road-public-charging-network",
  "licence": "Open data (transportdata.be)",
  "pipeline_version": "0.1.0",
- "last_run": "2026-12-26T14:08:35Z",
+ "last_run": "2026-12-26T18:50:23Z",
  "warnings": [],
  "part0": {},
  "tariffs": {
-  "fetched": "2026-12-26T14:08:35Z",
-  "last_modified": "Sat, 26 Dec 2026 14:08:42 GMT",
-  "body_bytes": 6260214,
-  "json_bytes": 6260214,
+  "fetched": "2026-12-26T18:50:23Z",
+  "last_modified": "Sat, 26 Dec 2026 18:50:28 GMT",
+  "body_bytes": 6260130,
+  "json_bytes": 6260130,
   "count": 18216
  }
 }
