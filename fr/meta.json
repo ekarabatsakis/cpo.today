@@ -1,16 +1,16 @@
 {
  "static": {
-  "sha256": "75447cc87bfc8d9dafa8aaadf53e49043ffa990a1f1154db5c3e2039959540fe",
-  "etag": "\"5e608ca1fd11c88b214c49ad3786e0c1-15\"",
-  "last_modified": "Fri, 25 Dec 2026 06:18:03 GMT",
-  "body_bytes": 123124778,
-  "json_bytes": 123124778,
-  "next_check": "2026-12-27T18:50:33Z",
-  "structure": "2768f60eb0317901c521b4c2a0c92f1ad217f53800572c68d81e380e67a9be05",
-  "fetched": "2026-12-25T15:49:48Z",
-  "source_ts": "2026-12-25T06:18:03Z",
-  "locations": 60075,
-  "evses": 174290,
+  "sha256": "308ccc587e445248d77852c373855b64181c15ae2db896107292fbd70adb998a",
+  "etag": "\"8dbd65f0ee5fea12c7b40370d434deb1-15\"",
+  "last_modified": "Sun, 27 Dec 2026 05:39:07 GMT",
+  "body_bytes": 123132605,
+  "json_bytes": 123132605,
+  "next_check": "2026-12-28T19:58:02Z",
+  "structure": "bb7a684ae2c498e8a38f5c1fba596ddd675648d69600be1f7e8e71aae771f007",
+  "fetched": "2026-12-27T19:58:02Z",
+  "source_ts": "2026-12-27T05:39:07Z",
+  "locations": 60082,
+  "evses": 174302,
   "dropped": 841
  },
  "dynamic": {
@@ -24,6 +24,6 @@
  "source_url": "https://transport.data.gouv.fr/datasets?locale=en&type=charging-stations",
  "licence": "Licence Ouverte / Open Licence 2.0 (Etalab)",
  "pipeline_version": "0.1.0",
- "last_run": "2026-12-27T15:27:35Z",
+ "last_run": "2026-12-27T19:58:02Z",
  "warnings": []
 }
