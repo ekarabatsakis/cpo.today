@@ -1,26 +1,26 @@
 {
  "static": {
-  "sha256": "2f77653fc9a38d9abcbf6d59dc1bfa387baf07bef17e7c6073762feb05f6cfe0",
+  "sha256": "60be0dd909226a6b73ec2dce81eab9ee56c3cd2b390208a23f318ac4dde80e16",
   "etag": null,
   "last_modified": null,
-  "body_bytes": 701500,
-  "json_bytes": 701500,
+  "body_bytes": 701563,
+  "json_bytes": 701563,
   "next_check": null,
   "structure": "f26aad77c6751394e4e700b699d04e572d3d1c47c3a01a4fed64d47d16a53472",
-  "fetched": "2026-12-28T22:01:27Z",
-  "source_ts": "2026-12-28T22:01:27Z",
+  "fetched": "2026-12-29T04:11:53Z",
+  "source_ts": "2026-12-29T04:11:53Z",
   "locations": 751,
   "evses": 3165,
   "dropped": 0
  },
  "dynamic": {
-  "sha256": "2f77653fc9a38d9abcbf6d59dc1bfa387baf07bef17e7c6073762feb05f6cfe0",
-  "fetched": "2026-12-28T22:01:27Z",
-  "source_ts": "2026-12-28T22:01:27Z",
+  "sha256": "60be0dd909226a6b73ec2dce81eab9ee56c3cd2b390208a23f318ac4dde80e16",
+  "fetched": "2026-12-29T04:11:53Z",
+  "source_ts": "2026-12-29T04:11:53Z",
   "evses": 1917,
   "orphan_evses": 0,
   "missing_evses": 0,
-  "changes": 527,
+  "changes": 99,
   "tariffs": 0,
   "tariffed_connectors": 0
  },
@@ -32,6 +32,6 @@
  "source_url": "https://data.public.lu/en/pages/topics/transport-charging-points-points-de-charge/",
  "licence": "Creative Commons Zero (data.public.lu)",
  "pipeline_version": "0.1.0",
- "last_run": "2026-12-28T22:01:27Z",
+ "last_run": "2026-12-29T04:11:53Z",
  "warnings": []
 }
