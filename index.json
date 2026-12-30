@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T01:31:59Z",
+ "generated": "2026-12-30T08:38:05Z",
  "countries": [
   {
    "code": "BE",
@@ -10,8 +10,8 @@
    "source_url": "https://transportdata.be/dataset/road-public-charging-network",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-30T01:31:32Z",
-   "dynamic_ts": "2026-12-30T01:31:32Z",
+   "static_ts": "2026-12-30T08:37:54Z",
+   "dynamic_ts": "2026-12-30T08:37:54Z",
    "locations": 3704,
    "evses": 11054
   },
@@ -52,10 +52,10 @@
    "source_url": "https://electrokinisi.yme.gov.gr/public/HelpMyfah/PublicData/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-29T02:38:10Z",
-   "dynamic_ts": "2026-12-30T01:26:48Z",
-   "locations": 4394,
-   "evses": 10319
+   "static_ts": "2026-12-30T02:38:11Z",
+   "dynamic_ts": "2026-12-30T08:36:49Z",
+   "locations": 4396,
+   "evses": 10323
   },
   {
    "code": "LT",
@@ -66,8 +66,8 @@
    "source_url": "https://ev.vialietuva.lt/en/data-provision",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-30T01:31:06Z",
-   "dynamic_ts": "2026-12-30T01:31:06Z",
+   "static_ts": "2026-12-30T08:37:26Z",
+   "dynamic_ts": "2026-12-30T08:37:26Z",
    "locations": 1992,
    "evses": 5804
   },
@@ -80,8 +80,8 @@
    "source_url": "https://data.public.lu/en/pages/topics/transport-charging-points-points-de-charge/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-30T01:31:38Z",
-   "dynamic_ts": "2026-12-30T01:31:38Z",
+   "static_ts": "2026-12-30T08:38:01Z",
+   "dynamic_ts": "2026-12-30T08:38:01Z",
    "locations": 752,
    "evses": 3167
   },
@@ -94,10 +94,10 @@
    "source_url": "https://docs.ndw.nu/en/data-uitwisseling/interface-beschrijvingen/dafne-api/",
    "refresh_minutes": 10,
    "live": true,
-   "static_ts": "2026-12-30T01:31:00Z",
-   "dynamic_ts": "2026-12-30T01:31:00Z",
-   "locations": 73601,
-   "evses": 189522
+   "static_ts": "2026-12-30T08:37:00Z",
+   "dynamic_ts": "2026-12-30T08:37:00Z",
+   "locations": 74510,
+   "evses": 191967
   }
  ]
 }
